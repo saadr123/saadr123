@@ -1,6 +1,17 @@
-# 💫 About Me:
+
 🔭 M.S. Data Science and AI @ University of Maryland<br>👯 RAG/LLM evaluation tooling, data science portfolio projects, or anything involving model evaluation and monitoring.<br>🤝 Breaking into data science/AI roles as a student. <br>🌱 Advanced RAG evaluation techniques and cost-optimization strategies for retrieval pipelines.<br>⚡ I enjoy riding my motorcycle 
 
+#Hi, I'm Saad Rehman 👋
+
+M.S. Data Science & AI candidate at the University of Maryland (College Park) — building end-to-end data science and ML projects across healthcare analytics, explainable modeling, and retrieval-augmented LLM systems.
+
+I like taking a problem from messy raw data all the way through to a model (and a dashboard) someone can actually trust and act on. Currently looking for Data Science / ML / AI internship and full-time roles.
+
+🎓 M.S. Data Science, University of Maryland (College Park, MD)
+🎓 B.S. Information Technology, Towson University
+🛠️ Python · scikit-learn · LightGBM/XGBoost · SHAP · Power BI · LangChain · Streamlit
+💼 Previously: Molina Healthcare · Analytic Roots LLC
+📫 saadrehman365@gmail.com www.linkedin.com/in/saad-rehman-76b96826b
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saadrehman365@gmail.com) 
